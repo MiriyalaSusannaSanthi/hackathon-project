@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kiosk AI</title>
+</head>
+<body>
+
+<h1>Smart Kiosk</h1>
+
+<select onchange="setLanguage(this.value)">
+    <option value="en">English</option>
+    <option value="hi">Hindi</option>
+    <option value="te">Telugu</option>
+    <option value="ta">Tamil</option>
+</select>
+
+<div id="menu"></div>
+
+<h2>Cart</h2>
+<ul id="cart"></ul>
+
+<button onclick="checkout()">Checkout</button>
+<button onclick="initVoice()">Start Assistant</button>
+
+<div id="payment"></div>
+
+<div id="captions" style="margin-top:20px; border:1px solid black; padding:10px;"></div>
+<div id="ai-status" style="margin-top:10px; font-weight:bold;"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
